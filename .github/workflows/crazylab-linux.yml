@@ -45,7 +45,7 @@ jobs:
           repo: bitcraze/crazyflie-release
           workflow: nightly.yml
           path: nightly
-        uses: dawidd6/action-download-artifact@v4
+        uses: dawidd6/action-download-artifact@v6
 
       - name: Reset power to all devices
         run: python3 management/usb-power-reset.py -a reset
